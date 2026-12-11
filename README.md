@@ -7,8 +7,6 @@ Disclaimer - This project is still in progress and has many things I want to fix
 
 [![omniauk/ros2-humble-interface-for-unitree-go1, explained in a one-minute video](https://gitdiagram.com/api/video/file?username=omniauk&repo=ros2-humble-interface-for-unitree-go1&format=poster)](https://gitdiagram.com/omniauk/ros2-humble-interface-for-unitree-go1/video)
 
-[![Watch a one-minute video tour of ros2-humble-interface-for-unitree-go1](https://gitdiagram.com/video-badge.svg)](https://gitdiagram.com/omniauk/ros2-humble-interface-for-unitree-go1/video)
-
 This is a ROS2 Wraper package designed to replace the developer api from the (no longer developed or supported):
 - Unitree_Legged_SDK -  Working
 - UnitreecameraSDK - Use a ros2 Bridge
